@@ -1301,3 +1301,28 @@
     display: none;
   }
 }
+
+/* Light theme alignment */
+.account-page { background: #f8f7f3; color: #263632; overflow: visible; }
+.account-bg-decoration { display: none; }
+.account-header h1, .profile-info h2, .stats-section h3, .settings-section h3, .database-info h3,
+.setting-info label, .history-topic, .set-name, .step-title, .backend-summary-type { color: #173f36; }
+.back-button { background: #fff; border-color: #d9ddd9; color: #40514b; }.back-button:hover { background: #edf3ef; color: #1f6b5a; }
+.profile-section, .stats-section, .settings-section, .problems-section, .database-info { background: #fff; border-color: #e5e3dc; box-shadow: 0 12px 36px rgba(45,57,52,.07); }
+.avatar-placeholder { background: #1f6b5a; }.role-badge { background: #e4eee9; border-color: #bad1c7; color: #1f6b5a; }
+.profile-info .email, .setting-info p, .backend-description, .setup-overview, .setup-requirements-list, .setup-limitations-list, .setup-note, .step-note, .backend-info-box, .warning-list { color: #5f6d68; }
+.profile-info .member-since, .stat-label, .history-date, .set-count, .empty-state, .backend-summary-label, .setup-toggle-hint, .db-status span:last-child { color: #7d8783; }
+.stat-card, .history-item, .set-card, .set-problem-item, .backend-info-box, .setup-step { background: #f8f9f7; border-color: #e1e4df; }
+.stat-card:hover, .history-item:hover { background: #f0f4f1; }.stat-value { color: #1f6b5a; }.stat-icon { color: #8b5e3c; }
+.setting-item, .tabs-header, .set-problems, .backend-setup-content, .setup-overview, .setup-block, .elaboration-section { border-color: #e5e6e1; }
+.setting-item select, .setting-item input[type="text"], .setting-item input[type="password"] { color: #263632; background-color: #fff; border-color: #d8ddd9; background-image: none; }
+.setting-item select option { background: #fff; color: #263632; }.setting-item select:focus, .setting-item input[type="text"]:focus, .setting-item input[type="password"]:focus { background: #fff; border-color: #1f6b5a; }
+.toggle-slider { background: #d7ddd9; }.toggle input:checked + .toggle-slider { background: #1f6b5a; }
+.tab-btn { color: #66736f; }.tab-btn:hover { color: #173f36; background: #edf3ef; }.tab-btn.active { color: #1f6b5a; background: #e4eee9; }
+.clear-history-btn, .toggle-visibility-btn, .copy-btn { background: #f4f5f2; border-color: #d9ddd9; color: #53615d; }
+.create-set-btn, .backend-save-btn { background: #1f6b5a; box-shadow: 0 4px 14px rgba(31,107,90,.2); }
+.set-header:hover { background: #f0f4f1; }.set-problem-item span, .backend-setup-toggle { color: #40514b; }
+.backend-summary-bar, .backend-setup-section { background: #f8f9f7; border-color: #dde1dd; }.backend-summary-bar:hover, .backend-setup-toggle:hover { background: #edf3ef; color: #173f36; }
+.backend-expand-icon, .setup-toggle-hint { color: #77827e; }.backend-info-box.info { background: #eef6fb; }.backend-info-box.warning, .backend-privacy-warning { background: #fff8e6; }
+.modal-content { background: #fff; border-color: #dedfd9; }.modal-content h3 { color: #173f36; }.new-set-input input, .existing-set-btn { background: #f8f9f7; border-color: #d8ddd9; color: #263632; }.existing-sets p, .modal-cancel { color: #5f6d68; }.modal-cancel { border-color: #d8ddd9; }
+.loading-state p { color: #5f6d68; }.loading-spinner { border-color: #dce3df; border-top-color: #1f6b5a; }
